@@ -44,6 +44,20 @@ section{padding:80px 0;scroll-margin-top:70px}
 .btn-wa{background:#1fa855;color:#fff}.btn-wa:hover{background:#178a45}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
 
+/* a la une */
+.une{background:linear-gradient(135deg,#063540 0%,#0b4a58 100%);color:#fff;padding:56px 0}
+.une .grid{display:grid;grid-template-columns:minmax(240px,360px) 1fr;gap:48px;align-items:start}
+.une img{width:100%;height:auto;border-radius:16px;box-shadow:0 18px 50px rgba(0,0,0,.35);display:block}
+.une .eyebrow{color:var(--yellow)}
+.une h2{color:#fff;margin:0 0 14px}
+.une .lead{color:rgba(255,255,255,.85)}
+.une ul{list-style:none;padding:0;margin:20px 0 24px;display:grid;gap:10px}
+.une li{padding-left:28px;position:relative;line-height:1.5}
+.une li::before{content:"✓";position:absolute;left:0;color:var(--yellow);font-weight:800}
+.une .price-tag{display:inline-block;background:var(--orange);color:#fff;font-weight:800;font-size:1.5rem;padding:8px 18px;border-radius:12px;margin-bottom:6px}
+.une .small{font-size:.92rem;color:rgba(255,255,255,.75);margin-top:16px}
+.une .btn-ghost{color:#fff;border-color:#fff}.une .btn-ghost:hover{background:#fff;color:var(--navy)}
+@media(max-width:860px){.une{padding:40px 0}.une .grid{grid-template-columns:1fr;gap:28px}.une .grid>a{order:2}.une img{max-width:340px;margin:0 auto}}
 /* launch banner */
 .launch{background:var(--navy);color:#fff;font-size:.95rem;text-align:center;padding:10px 16px}
 .launch strong{color:var(--yellow)}
@@ -211,6 +225,30 @@ footer .logo img{height:54px}
 </header>
 
 <main>
+<!-- A LA UNE -->
+<section class="une" id="a-la-une">
+  <div class="wrap grid">
+    <a href="img/a-la-une/infographie-noel-2026.jpg" target="_blank" rel="noopener"><img src="img/a-la-une/infographie-noel-2026.jpg" alt="Affiche : Initiation à l'infographie, spécial vacances de Noël, 1re édition, au Centre ACDI Bondoukou" width="1000" height="1398"></a>
+    <div>
+      <span class="eyebrow">🎄 À la une · Spécial vacances de Noël</span>
+      <h2>Initiation à l'infographie : crée tes propres logos et affiches !</h2>
+      <p class="lead">Première édition d'une formation courte pour apprendre les bases du graphisme, avec des enseignants-chercheurs d'université et des professionnels.</p>
+      <ul>
+        <li><b>Au programme :</b> bases du graphisme (couleurs, typographie, mise en page), retouche photo, création de logo, affiches et visuels pour les fêtes et les réseaux sociaux</li>
+        <li><b>Dates :</b> lundi 21 et mercredi 23 décembre, lundi 28 et mercredi 30 décembre 2026, de 9h à 12h</li>
+        <li><b>Lieu :</b> Centre ACDI, derrière le GMI, près de la Station Oryx, Bondoukou</li>
+        <li><b>Condition :</b> venir avec son ordinateur portable</li>
+        <li>Attestation de formation délivrée</li>
+      </ul>
+      <div class="price-tag">10 000 F</div> <span>attestation comprise · places limitées</span>
+      <div class="btns" style="margin-top:22px">
+        <a class="btn btn-primary" href="https://wa.me/2250720201013?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20ma%20place%20pour%20l%27initiation%20%C3%A0%20l%27infographie%20(sp%C3%A9cial%20No%C3%ABl)." target="_blank" rel="noopener">Réserver ma place sur WhatsApp</a>
+        <a class="btn btn-ghost" href="tel:+2250171662142">Appeler le 01 71 66 21 42</a>
+      </div>
+      <p class="small">Inscriptions jusqu'au 18 décembre · 07 20 20 10 13 / 01 71 66 21 42</p>
+    </div>
+  </div>
+</section>
 <!-- HERO -->
 <section class="hero" id="accueil">
   <div class="wrap hero-grid">
